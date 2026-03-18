@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E65A49A6-094C-428F-91F0-58B7D015F3C4}|AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem.csproj|c:\\users\\ituser\\source\\repos\\air_dr_utilitysystem\\air_dr_utilitysystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65A49A6-094C-428F-91F0-58B7D015F3C4}|AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem.csproj|solutionrelative:air_dr_utilitysystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65A49A6-094C-428F-91F0-58B7D015F3C4}|AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem.csproj|c:\\users\\ituser\\source\\repos\\air_dr_utilitysystem\\air_dr_utilitysystem\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65A49A6-094C-428F-91F0-58B7D015F3C4}|AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem.csproj|solutionrelative:air_dr_utilitysystem\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65A49A6-094C-428F-91F0-58B7D015F3C4}|AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem.csproj|C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\air_dr_utilitysystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E65A49A6-094C-428F-91F0-58B7D015F3C4}|AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem.csproj|solutionrelative:air_dr_utilitysystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65A49A6-094C-428F-91F0-58B7D015F3C4}|AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem.csproj|c:\\users\\ituser\\source\\repos\\air_dr_utilitysystem\\air_dr_utilitysystem\\service\\emailnotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65A49A6-094C-428F-91F0-58B7D015F3C4}|AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem.csproj|solutionrelative:air_dr_utilitysystem\\service\\emailnotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65A49A6-094C-428F-91F0-58B7D015F3C4}|AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem.csproj|c:\\users\\ituser\\source\\repos\\air_dr_utilitysystem\\air_dr_utilitysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65A49A6-094C-428F-91F0-58B7D015F3C4}|AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem.csproj|solutionrelative:air_dr_utilitysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem\\Program.cs",
+              "RelativeDocumentMoniker": "AIR_DR_UtilitySystem\\Program.cs",
+              "ToolTip": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem\\Program.cs",
+              "RelativeToolTip": "AIR_DR_UtilitySystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:31:18.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "AIR_DR_UtilitySystem\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem\\Form1.Designer.cs",
+              "RelativeToolTip": "AIR_DR_UtilitySystem\\Form1.Designer.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwDkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:30:29.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmailNotification.cs",
+              "DocumentMoniker": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem\\Service\\EmailNotification.cs",
+              "RelativeDocumentMoniker": "AIR_DR_UtilitySystem\\Service\\EmailNotification.cs",
+              "ToolTip": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem\\Service\\EmailNotification.cs",
+              "RelativeToolTip": "AIR_DR_UtilitySystem\\Service\\EmailNotification.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T11:17:41.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem\\Form1.cs",
+              "RelativeDocumentMoniker": "AIR_DR_UtilitySystem\\Form1.cs",
+              "ToolTip": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem\\Form1.cs",
+              "RelativeToolTip": "AIR_DR_UtilitySystem\\Form1.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAjwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T10:08:48.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem\\Form1.cs",
+              "RelativeDocumentMoniker": "AIR_DR_UtilitySystem\\Form1.cs",
+              "ToolTip": "C:\\Users\\ITuser\\source\\repos\\AIR_DR_UtilitySystem\\AIR_DR_UtilitySystem\\Form1.cs [Design]",
+              "RelativeToolTip": "AIR_DR_UtilitySystem\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T09:53:34.783Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
